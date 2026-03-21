@@ -34,11 +34,11 @@ export async function middleware(request: NextRequest) {
         const role = session.user.role;
         switch (role) {
           case "admin":
-            return NextResponse.redirect(new URL("/admin/dashboard", request.url));
+            return NextResponse.redirect(new URL("/dashboard", request.url));
           case "supervisor":
-            return NextResponse.redirect(new URL("/supervisor/dashboard", request.url));
+            return NextResponse.redirect(new URL("/dashboard", request.url));
           case "salesman":
-            return NextResponse.redirect(new URL("/salesman/dashboard", request.url));
+            return NextResponse.redirect(new URL("/dashboard", request.url));
           default:
             return NextResponse.redirect(new URL("/dashboard", request.url));
         }

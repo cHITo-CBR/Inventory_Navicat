@@ -22,16 +22,15 @@ export default async function HomePage() {
 
   switch (role) {
     case "admin":
-      redirect("/admin/dashboard");
+      redirect("/dashboard");
       break;
     case "supervisor":
-      redirect("/supervisor/dashboard");
+      redirect("/dashboard");
       break;
     case "salesman":
-      redirect("/salesman/dashboard");
+      redirect("/dashboard");
       break;
     default:
-      // Fallback for other roles (e.g., buyer/customer)
       redirect("/dashboard");
       break;
   }
